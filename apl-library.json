@@ -1,0 +1,20 @@
+{
+  "name": "schedule",
+  "package": "schedule",
+  "version": "1.0.0",
+  "title": "مكتبة schedule — جدولة المهام للغة APL",
+  "description": "جدولة المهام. كلمات عربية للغة APL تلف حزمة schedule.",
+  "entry": "schedule_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "schedule"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "schedule"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-schedule"
+}
